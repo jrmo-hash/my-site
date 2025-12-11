@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <button id="themeBtn">Toggle Dark Mode</button>
+
+    <div id="matrix-container"></div>
+
+    <div class="content">
+        <div>
+            <h2>
+                <a href="#home">Home</a> |
+                <a href="#about">About Me</a>
+            </h2>
+        </div>
+        <hr>
+
+        <table>
+            <tr>
+                <td style="padding-right: 20px; vertical-align: top;">
+                    <div id="home">
+                        <img src="https://uploads.onecompiler.io/444vmkshq/445jqwhcx/profile.png" alt="Profile Image"><br><br>
+                        <h2 id="name">Jione Rico M. Orde</h2>
+                        <span id="jobTitle">Web Designer</span>
+                        <button id="editJobBtn">Edit Job Title</button>
+                    </div>
+                    <hr>
+
+                    <div>
+                        <h3>Contact</h3>
+                        <p>Email: ordejm@students.nu-fairview.edu.ph</p>
+                    </div>
+                    <hr>
+
+                    <div>
+                        <h3>Skills</h3>
+                        <button id="toggleSkillsBtn">Hide Skills</button>
+                        <div id="skillsSection">
+                            <dl>
+                                <dd>• Frontend</dd>
+                                <dd>• HTML</dd>
+                                <dd>• CSS</dd>
+                                <dd>• JavaScript</dd>
+                            </dl>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3>Hobbies</h3>
+                        <dl>
+                            <dd>• Watching series or films</dd>
+                            <dd>• Reading comics</dd>
+                            <dd>• Binge eating</dd>
+                        </dl>
+                    </div>
+                </td>
+
+                <td style="padding-left: 20px; vertical-align: top;">
+                    <div id="about">
+                        <h2>About Me</h2>
+                        <span>2nd Year I.T. Student from N.U. Fairview</span>
+                    </div>
+                    <hr>
+
+                    <div id="experiences">
+                        <h2>Experiences & Achievements</h2>
+                        <dl>
+                            <dd>• Food & Beverage Services</dd>
+                            <dd>• Events Management</dd>
+                            <dd>• Initial Python & Java skills</dd>
+                        </dl>
+                    </div>
+                    <hr>
+
+                    <div id="intro">
+                        <h2>Personal Introduction</h2>
+                        <span>I chose Information Technology course not because of its monetary advantages to earn a lump sum of money once you appointed on that job, it's all about the willingness to learn about concepts of all things I.T. related...</span>
+                    </div>
+                    <hr>
+
+                    <h2>Message Me</h2>
+                    <form action="submit" method="post" onsubmit="return validateForm()">
+                        <p>
+                            Name:<br>
+                            <input type="text" name="name" id="nameField">
+                        </p>
+                        <p>
+                            Email:<br>
+                            <input type="email" name="email" id="emailField">
+                        </p>
+                        <p>
+                            Message:<br>
+                            <textarea id="msgBox" maxlength="200"></textarea>
+                            <p>Characters left: <span id="counter">200</span></p>
+                        </p>
+                        <p>
+                            <input type="submit" value="Send">
+                        </p>
+                    </form>
+                </td>
+            </tr>
+        </table>
+
+        <hr>
+
+        <div>
+            <button id="quoteBtn">Show Random Quote</button>
+            <p id="quoteText"></p>
+        </div>
+
+        <hr>
+
+        <footer>
+            <p id="dateDisplay"></p>
+        </footer>
+
+        <div>
+            <p>
+                <center><strong>WebProg - Web Programming 2025</strong></center>
+            </p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
